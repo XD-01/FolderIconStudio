@@ -1,0 +1,8 @@
+/target/
+/icon-data/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.folder-icon-studio*.ico
